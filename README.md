@@ -106,12 +106,13 @@ The card identifier may differ on other systems.
 
 ## Compatibility
 
-Internal speaker playback was confirmed on the original local
-NixOS integration. The standalone module builds successfully
-against Linux 7.4.0.
+Internal speaker playback confirmed after reboot using the standalone
+NixOS module on a physical iMac18,3 running Linux 7.4.0.
 
-Standalone module boot testing, microphone, headphone detection
-and suspend/resume testing are pending.
+Analog Stereo playback tested using Firefox and YouTube.
+Bass response subjectively normal with the Serpantinum Bass EQ preset.
+
+Microphone, headphone detection and suspend/resume remain untested.
 
 Other kernel versions and iMac models remain unverified.
 
