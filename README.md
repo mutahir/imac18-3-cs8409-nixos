@@ -116,20 +116,43 @@ Microphone, headphone detection and suspend/resume remain untested.
 
 Other kernel versions and iMac models remain unverified.
 
-## Credits
+## Credits and Acknowledgements
 
-This project provides NixOS packaging and integration for the
-existing upstream Apple Cirrus Logic audio driver.
+This project provides NixOS packaging and integration for the existing
+Apple Cirrus Logic audio driver.
 
-- https://github.com/davidjo/snd_hda_mac
-- https://github.com/ch-benard/snd_hda_mac
+### Upstream driver
 
-Pinned upstream commit:
+- Original project: [davidjo/snd_hda_macbookpro](https://github.com/davidjo/snd_hda_macbookpro)
+- Driver fork: [ch-benard/snd_hda_mac](https://github.com/ch-benard/snd_hda_mac)
+- Branch: `fix-kernel-7.3-jacktbl`
+- Pinned commit: `54526b8129d28abf05f09c014b1d2761a5236231`
 
-`54526b8129d28abf05f09c014b1d2761a5236231`
+### Upstream contributors
 
-All credit for the underlying driver belongs to its respective
-authors and contributors.
+- davidjo
+- ch-benard (driver fork)
+- leifliddy
+- Francisco-Beltran-Millalen
+- CuriousTommy
+- FatildaIV
+- osalbahr
+- Supreeeme
+
+Thank you to all upstream authors and contributors for making
+Linux audio support on Apple hardware possible.
+
+### NixOS integration
+
+NixOS packaging, integration and hardware validation by
+[mutahir](https://github.com/mutahir).
+
+## License
+
+Original NixOS integration and documentation are released under
+[CC0-1.0](LICENSE).
+
+The upstream driver remains under its original GPL-2.0 license.
 
 ## Disclaimer
 
